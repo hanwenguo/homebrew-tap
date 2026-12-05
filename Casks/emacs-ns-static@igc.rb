@@ -1,6 +1,6 @@
 cask "emacs-ns-static@igc" do
-  version "20261204094407,igc-9c31f30"
-  sha256 "2f8d6172e7763e9854191a59f23a319159fbe15864f9d6476b5710b0d79e7d05"
+  version "20261205051852,igc-b423114"
+  sha256 "5ce7a62dedf8603818aef36afc1c182409b195bb106eb2e2f05c50bf733b235b"
 
   url "https://github.com/hanwenguo/emacs-ns-static-build/releases/download/#{version.csv.second}/Emacs-igc.tar.xz"
   name "Emacs NS Static (IGC)"

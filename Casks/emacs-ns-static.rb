@@ -1,6 +1,6 @@
 cask "emacs-ns-static" do
-  version "20261208230611,emacs-31-deb48a0"
-  sha256 "495f08848cbdc7aad78b025b91437ad5091615f26342e7ea2908fe8181506157"
+  version "20261212045747,emacs-31-183446a"
+  sha256 "c2c0c13c6643afa9ffd8d215e1396214eb410291c8512ca8727ae72b6c14237c"
 
   url "https://github.com/hanwenguo/emacs-ns-static-build/releases/download/#{version.csv.second}/Emacs.tar.xz"
   name "Emacs NS Static (Emacs 31)"

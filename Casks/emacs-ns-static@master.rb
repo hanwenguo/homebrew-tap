@@ -1,6 +1,6 @@
 cask "emacs-ns-static@master" do
-  version "20261224041423,master-b33b9ff"
-  sha256 "90d05ddf7c8b66545ee59f7d44e2bfc32a7329e39ce48ed87cc13fe350a3a9d1"
+  version "20261226040449,master-bc399cb"
+  sha256 "3153260821270a19513f290941eae07d7fa32d9fdb761c805c95951500c01313"
 
   url "https://github.com/hanwenguo/emacs-ns-static-build/releases/download/#{version.csv.second}/Emacs-master.tar.xz"
   name "Emacs NS Static (Master)"

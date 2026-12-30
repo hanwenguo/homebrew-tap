@@ -1,6 +1,6 @@
 cask "font-akvesoi" do
-  version "34.9.2"
-  sha256 "b694d0cb7cb560eaaeb7bb3a8399b91398d988c13c301ce216fd254429c4ed54"
+  version "34.10.0"
+  sha256 "f4df55441dc66d5447da12600bd8b5ffb842dc4c93884e0f77eb61e131f98fca"
 
   url "https://github.com/hanwenguo/Akvesoi/releases/download/v#{version}/PkgTTC-Akvesoi-#{version}.zip"
   name "Akvesoi"
